@@ -9,3 +9,5 @@ class Calculator:
 if __name__ == "__main__":
     calc = Calculator()
     print(f"Calculator lista (2 + 2 = {calc.suma(2, 2)})")
+
+# verificacion branch protection ruleset
