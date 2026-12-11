@@ -6,11 +6,11 @@ Este documento registra la configuración exacta del Ruleset para proteger la ra
 
 Ruta en GitHub: `Settings → Rules → Rulesets → New ruleset → New branch ruleset`
 
-| Campo | Valor Configurado | Propósito TBD |
+| Campo | Valor requerido | Propósito TBD |
 | :--- | :--- | :--- |
 | **Ruleset Name** | `main` | Identificar la política de la rama troncal |
 | **Enforcement status** | `Active` | Aplicar reglas de inmediato |
-| **Bypass list** | `Repository admin` (opcional según trabajo individual vs equipo) | Permite desbloquear PRs propios si no hay revisor externo |
+| **Bypass list** | Sin bypass por defecto | Se requiere aprobación de otra cuenta; una excepción solo con autorización expresa |
 | **Branch targeting criteria** | `Include default branch` (`main`) + `Include by pattern` (`main`) | Cubre exactamente la rama troncal |
 | **Restrict deletions** | Activado | Evita borrado accidental de `main` |
 | **Require a pull request before merging** | Activado (`Required approvals: 1`) | Obliga revisión por pares / PR antes de integrar |
