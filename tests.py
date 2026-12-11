@@ -7,3 +7,7 @@ def test_sums_2_numbers():
 
 def test_sums_negative_numbers():
     assert Calculator().suma(-3, 5) == 2
+
+
+def test_sums_zero():
+    assert Calculator().suma(0, 7) == 7
